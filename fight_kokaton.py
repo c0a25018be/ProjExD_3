@@ -185,7 +185,7 @@ def main():
                     time.sleep(1)
 
         bombs = [bomb for bomb in bombs if bomb is not None]
-
+        
 
         key_lst = pg.key.get_pressed()
         bird.update(key_lst, screen)
