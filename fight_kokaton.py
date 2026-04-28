@@ -171,9 +171,10 @@ def main():
                 if beam.rct.colliderect(bomb.rct):
                     beam = None 
                     bomb = None 
+                    bird.change_img(6, screen)
+                    pg.display.update()
+                    time.sleep(1)
 
-        
-        
         key_lst = pg.key.get_pressed()
         bird.update(key_lst, screen)
         if beam is not None:
@@ -183,7 +184,6 @@ def main():
         pg.display.update()
         tmr += 1
         clock.tick(50)
-
 
 if __name__ == "__main__":
     pg.init()
